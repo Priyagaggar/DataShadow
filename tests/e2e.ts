@@ -29,7 +29,7 @@ async function device() {
   await page.goto(base);
   return { context, page };
 }
-const go = (p: Page, name: string) => p.getByRole('link', { name, exact: true }).click();
+const go = (p: Page, name: string) => p.getByRole('navigation', { name: 'Main' }).getByRole('link', { name, exact: true }).click();
 const step = (s: string) => console.log(`✔ ${s}`);
 const shot = async (p: Page, n: string) => { if (shots) await p.screenshot({ path: `${shots}/${n}.png`, fullPage: true }); };
 
@@ -269,6 +269,7 @@ try {
   await p.getByTestId('import-summary').getByText('new transaction', { exact: false }).waitFor();
   await shot(p, 'import');
   await p.getByRole('button', { name: 'Import', exact: true }).click();
+  await p.getByText('Imported 2 transaction(s).', { exact: false }).first().waitFor(); // the preview has closed
   await p.getByRole('row', { name: /2026-11-05.*Imported chai/ }).waitFor();
   await upload(statement);
   await map();
