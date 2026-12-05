@@ -1,4 +1,4 @@
-# Render free web service (not yet deployed). Render provides HTTPS and sets PORT.
+# Render free web service . Render provides HTTPS and sets PORT.
 # DATABASE_URL is entered in the Render dashboard and never committed. Use a free Neon database;
 # without it SQLite is used, and a free instance loses that file whenever it sleeps.
 services:

@@ -9,6 +9,7 @@
     "dev": "concurrently -k \"node --watch server/index.ts\" \"vite\"",
     "build": "tsc --noEmit && vite build",
     "start": "node server/index.ts",
+    "start:neon": "node --env-file=.env.local server/index.ts",
     "test": "node --test tests/unit.test.ts tests/server.test.ts",
     "e2e": "node tests/e2e.ts"
   },

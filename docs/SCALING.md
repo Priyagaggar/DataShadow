@@ -32,4 +32,4 @@ Totals, trends, recurring-purchase detection, savings estimates, categorising an
 
 ## Not measured
 
-No load test has been run, so this document makes no claim about how many users one instance can serve. The app has not been deployed publicly.
+No load test has been run, so this document makes no claim about how many users one instance can serve. A demo runs on a free Render instance, which is not a measure of capacity.

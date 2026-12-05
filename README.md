@@ -2,6 +2,8 @@
 
 A privacy-first personal finance app that demonstrates a zero trust personal data architecture (SNH-WD-03). It asks one question of every operation: what is the minimum the server actually needs?
 
+**Live demo:** https://data-shadow-ijhh.onrender.com (free hosting: it sleeps when idle and can take about a minute to wake; use sample data only)
+
 ## Run it
 
 Requires Node.js 24 or newer. No database server is needed (SQLite is built into Node).
