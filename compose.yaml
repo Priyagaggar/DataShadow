@@ -1,0 +1,21 @@
+# App plus Postgres on this machine:  POSTGRES_PASSWORD=choose-one docker compose up --build
+# If port 8787 is taken, also set HOST_PORT.
+services:
+  app:
+    build: .
+    ports: ['127.0.0.1:${HOST_PORT:-8787}:8787']   # local only; put HTTPS in front before exposing it
+    environment:
+      DATABASE_URL: postgres://postgres:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@db:5432/postgres
+    depends_on:
+      db: { condition: service_healthy }
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes: ['pgdata:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'postgres']
+      interval: 2s
+      retries: 30
+volumes:
+  pgdata:

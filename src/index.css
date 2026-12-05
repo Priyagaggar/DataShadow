@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body { background: #f8fafc; color: #0f172a; }
+/* A visible focus ring for keyboard users, including the label that wraps the hidden file input. */
+:focus-visible, label:has(input[type='file']:focus-visible) { outline: 2px solid #4f46e5; outline-offset: 2px; }
+main:focus { outline: none; }

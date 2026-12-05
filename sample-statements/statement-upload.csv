@@ -1,0 +1,90 @@
+date,description,amount,balance,type
+2026-09-01,NEFT Salary credit,55000,73500,income
+2026-09-02,UPI DMart groceries,2150,71350,expense
+2026-09-03,UPI House rent,14000,57350,expense
+2026-09-04,UPI Cigarette shop,120,57230,expense
+2026-09-05,Netflix subscription,499,56731,expense
+2026-09-06,City Wine Store,850,55881,expense
+2026-09-07,Swiggy order,340,55541,expense
+2026-09-08,Uber ride,180,55361,expense
+2026-09-10,Electricity bill payment,1620,53741,expense
+2026-09-11,UPI Cigarette shop,120,53621,expense
+2026-09-11,UPI DMart groceries,1780,51841,expense
+2026-09-13,Swiggy order,275,51566,expense
+2026-09-13,Uber ride,240,51326,expense
+2026-09-15,Amazon purchase,2299,49027,expense
+2026-09-18,Apollo Pharmacy,560,48467,expense
+2026-09-18,UPI Cigarette shop,120,48347,expense
+2026-09-18,Uber ride,150,48197,expense
+2026-09-19,Swiggy order,410,47787,expense
+2026-09-20,City Wine Store,920,46867,expense
+2026-09-20,UPI DMart groceries,2430,44437,expense
+2026-09-23,Uber ride,210,44227,expense
+2026-09-25,UPI Cigarette shop,120,44107,expense
+2026-09-25,Swiggy order,360,43747,expense
+2026-09-28,Uber ride,180,43567,expense
+2026-09-29,UPI DMart groceries,1990,41577,expense
+2026-10-01,NEFT Salary credit,55000,96577,income
+2026-10-01,Swiggy order,295,96282,expense
+2026-10-02,UPI Cigarette shop,120,96162,expense
+2026-10-03,UPI House rent,14000,82162,expense
+2026-10-03,Uber ride,240,81922,expense
+2026-10-04,City Wine Store,780,81142,expense
+2026-10-05,Netflix subscription,499,80643,expense
+2026-10-07,Swiggy order,340,80303,expense
+2026-10-08,UPI DMart groceries,2150,78153,expense
+2026-10-08,Uber ride,150,78003,expense
+2026-10-09,UPI Cigarette shop,120,77883,expense
+2026-10-10,Electricity bill payment,1380,76503,expense
+2026-10-13,Swiggy order,275,76228,expense
+2026-10-13,Uber ride,210,76018,expense
+2026-10-15,Interest credit,212,76230,income
+2026-10-16,UPI Cigarette shop,120,76110,expense
+2026-10-17,UPI DMart groceries,1780,74330,expense
+2026-10-18,Apollo Pharmacy,1240,73090,expense
+2026-10-18,City Wine Store,850,72240,expense
+2026-10-18,Uber ride,180,72060,expense
+2026-10-19,Swiggy order,410,71650,expense
+2026-10-22,Swiggy order,2600,69050,expense
+2026-10-23,UPI Cigarette shop,120,68930,expense
+2026-10-23,Uber ride,240,68690,expense
+2026-10-25,Swiggy order,360,68330,expense
+2026-10-26,UPI DMart groceries,2430,65900,expense
+2026-10-28,Uber ride,150,65750,expense
+2026-10-30,UPI Cigarette shop,120,65630,expense
+2026-10-31,Swiggy order,295,65335,expense
+2026-11-01,NEFT Salary credit,55000,120335,income
+2026-11-01,City Wine Store,920,119415,expense
+2026-11-02,Uber ride,210,119205,expense
+2026-11-02,UPI Sharma General Store,430,118775,expense
+2026-11-03,UPI House rent,14000,104775,expense
+2026-11-04,UPI DMart groceries,1990,102785,expense
+2026-11-05,Netflix subscription,499,102286,expense
+2026-11-06,UPI Cigarette shop,120,102166,expense
+2026-11-06,Swiggy order,340,101826,expense
+2026-11-07,Uber ride,180,101646,expense
+2026-11-10,Electricity bill payment,1150,100496,expense
+2026-11-12,Swiggy order,275,100221,expense
+2026-11-12,Uber ride,240,99981,expense
+2026-11-12,Flipkart purchase,4599,95382,expense
+2026-11-13,UPI Cigarette shop,120,95262,expense
+2026-11-13,UPI DMart groceries,2150,93112,expense
+2026-11-15,City Wine Store,780,92332,expense
+2026-11-17,Uber ride,150,92182,expense
+2026-11-18,Apollo Pharmacy,560,91622,expense
+2026-11-18,Swiggy order,410,91212,expense
+2026-11-20,UPI Cigarette shop,120,91092,expense
+2026-11-20,ATM cash withdrawal,3000,88092,expense
+2026-11-22,UPI DMart groceries,1780,86312,expense
+2026-11-22,Uber ride,210,86102,expense
+2026-11-24,Swiggy order,360,85742,expense
+2026-11-27,UPI Cigarette shop,120,85622,expense
+2026-11-27,Uber ride,180,85442,expense
+2026-11-29,City Wine Store,850,84592,expense
+2026-11-30,Swiggy order,295,84297,expense
+2026-12-01,NEFT Salary credit,55000,139297,income
+2026-12-01,UPI DMart groceries,2430,136867,expense
+2026-12-02,Uber ride,240,136627,expense
+2026-12-03,UPI House rent,14000,122627,expense
+2026-12-04,UPI Cigarette shop,120,122507,expense
+2026-12-05,Netflix subscription,499,122008,expense

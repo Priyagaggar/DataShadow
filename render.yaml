@@ -1,0 +1,14 @@
+# Render free web service (not yet deployed). Render provides HTTPS and sets PORT.
+# DATABASE_URL is entered in the Render dashboard and never committed. Use a free Neon database;
+# without it SQLite is used, and a free instance loses that file whenever it sleeps.
+services:
+  - type: web
+    name: data-shadow
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATABASE_URL
+        sync: false
